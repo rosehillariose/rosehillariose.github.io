@@ -1,15 +1,14 @@
 # Rosemol Hillariose Portfolio
 
-Portfolio site of Rosemol Hillariose — articles, case studies and design collections.
+Site of Rosemol Hillariose — AI safety, RLHF and content strategy & management.
 
 ## Pages
-- `index.html` — home: hero, highlights, experience timeline, skills, contact
-- `portfolio.html` — 8 portfolio pieces, category filters, lightbox
-- `resume.html` — resume with print-friendly styles; PDF: `assets/Rosemol-Hillariose-Resume.pdf`
+- `index.html` — home: hero, featured project (AI Visibility Checker), services, experience timeline, skills, contact
+- `resume.html` — resume with projects, print-friendly styles; PDF: `assets/Rosemol-Hillariose-Resume.pdf`
 - `404.html` — error page
 
 ## Stack
-- Static HTML + vanilla CSS/JS (one stylesheet, three small scripts) — no frameworks, no build step
+- Static HTML + vanilla CSS/JS (one stylesheet, two small scripts) — no frameworks, no build step
 - Fonts: Space Grotesk (display) and Inter (body) via Google Fonts
 - All internal paths are relative
 

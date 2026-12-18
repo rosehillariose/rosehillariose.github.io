@@ -42,32 +42,4 @@
     });
   }
 
-  /* lightbox helpers (portfolio page wires the rest) */
-  window.RH = window.RH || {};
-  window.RH.lightbox = function (root) {
-    var dialog = root.querySelector(".lightbox-dialog");
-    var closeBtn = root.querySelector(".lightbox-close");
-    var lastFocus = null;
-    function open() {
-      lastFocus = document.activeElement;
-      root.classList.add("is-open");
-      root.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-      if (closeBtn) closeBtn.focus();
-    }
-    function close() {
-      root.classList.remove("is-open");
-      root.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-      if (lastFocus && lastFocus.focus) lastFocus.focus();
-    }
-    root.addEventListener("click", function (e) {
-      if (e.target === root || e.target.classList.contains("lightbox-backdrop")) close();
-    });
-    if (closeBtn) closeBtn.addEventListener("click", close);
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && root.classList.contains("is-open")) close();
-    });
-    return { open: open, close: close };
-  };
 })();
